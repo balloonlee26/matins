@@ -61,6 +61,15 @@
   <p>If you turn on the daily reminder, Matins asks iOS for notification permission and schedules reminders locally on your device. The reminder can show the plan day and Bible reading. Matins does not use a push-notification server for these reminders and does not send your reminder choice or reading plan to the developer.</p>
   <p>You can turn reminders off in Matins or in iOS Settings. Turning them off stops Matins from scheduling new daily reminders.</p>
 
+  <h2>Optional audio downloads</h2>
+  <p>Matins can optionally download generated narration audio for a day (Scripture, Analysis, or both) so it can play offline. Audio is never downloaded unless you tap Listen or Download, or turn on download-ahead.</p>
+  <ul>
+    <li>A download is a plain request for a public audio file from the hosting provider named in the app release (GitHub Releases for the internal phase). Matins sends no account, no device or app identifier, no cookies, no custom headers, and no listening history. It does not report what you played, finished, or deleted.</li>
+    <li>As with any file download, the hosting provider necessarily receives technical information such as your IP address, the request time, the system user agent, and which file was requested, and handles it under its own policies. The developer receives no per-user download logs from GitHub Releases, only aggregate download counts.</li>
+    <li>Downloaded audio, playback position, speed, and scope choices stay on your device. You can delete downloaded audio per day or all at once in Aa, Audio, Manage downloads. Deleting the app removes downloaded audio with its other local data.</li>
+    <li>Listening never marks chapters read, advances your reading plan, or moves your reading place.</li>
+  </ul>
+
   <h2>Retention and deletion</h2>
   <p>Local Matins information remains on your device until you change it, clear it where Matins provides a control, or delete the app.</p>
   <ul>
@@ -85,8 +94,8 @@
   <p>Matins is not directed to children and does not knowingly collect personal data from children through the app. Because Matins stores reading information only on the device, a parent or guardian who is concerned about local information on a child’s device can clear recent searches, change settings, or delete the app from that device.</p>
 
   <h2>Future features</h2>
-  <p>This policy describes Matins as currently designed. If a future version adds downloadable audio, sync, an account, a backend service, analytics, crash reporting, advertising, or another feature that sends data off the device, the developer will update this policy and Matins’s App Privacy label before or when that feature is released, as required.</p>
-  <p>Downloading content from a server can expose technical information such as an IP address, request time, and the file requested to the hosting provider. Any future downloadable-content feature will be reviewed for those effects before release.</p>
+  <p>This policy describes Matins as currently designed. If a future version adds sync, an account, a backend service, analytics, crash reporting, advertising, or another feature that sends data off the device, the developer will update this policy and Matins’s App Privacy label before or when that feature is released, as required.</p>
+  <p>Any future feature that sends data off the device will be reviewed for those effects before release.</p>
 
   <h2>Changes to this policy</h2>
   <p>The developer may update this policy when Matins changes or when legal or App Store requirements change. The updated policy will show a new effective date. Material changes to data collection will be reflected in the policy and, where required, in Matins’s App Privacy label before the changed collection begins.</p>
