@@ -39,7 +39,7 @@
     <li>Appearance, Scripture text size, line spacing, and paragraph or verse-line layout.</li>
     <li>Reading-plan start date, current or last-read day, saved reading place, temporary lookup and Return places, and whether study notes are open and where.</li>
     <li>Chapters you mark as read and overall reading progress.</li>
-    <li>Up to five recent searches that you opened from search results.</li>
+    <li>Up to five recent searches, kept only after you open a result from that search. Submitting a search that opens nothing does not add it to Recent. Recent searches stay on this device.</li>
     <li>Daily-reminder on/off choice and reminder time.</li>
     <li>First-use/setup state and internal migration state needed to preserve your place across app updates.</li>
   </ul>
@@ -62,20 +62,21 @@
   <p>You can turn reminders off in Matins or in iOS Settings. Turning them off stops Matins from scheduling new daily reminders.</p>
 
   <h2>Optional audio downloads</h2>
-  <p>Matins can optionally download generated narration audio for a day (Scripture, Analysis, or both) so it can play offline. Audio is never downloaded unless you tap Listen or Download, or turn on download-ahead.</p>
+  <p>Matins can optionally download generated narration audio for a day (Scripture, Analysis, or both) so it can play offline. Audio is downloaded only when you tap Listen or Download, or when you turn on download-ahead. Continuous play by itself does not download: when a day finishes, continuous play moves to the next day only if that day is already downloaded, unless download-ahead is on. Download-ahead downloads upcoming days in the background, obeys your Wi-Fi-only choice and Low Data Mode, and stops when you turn it off.</p>
   <ul>
-    <li>A download is a plain request for a public audio file from the hosting provider named in the app release (GitHub Releases for the internal phase). Matins sends no account, no device or app identifier, no cookies, no custom headers, and no listening history. It does not report what you played, finished, or deleted.</li>
+    <li>A download is a plain request for a public audio file from the hosting provider named in the app release (GitHub Releases for the internal phase). Matins sends no account, no device or app identifier, no cookies, no custom headers, and no listening history; audio requests accept no cookies and use no URL cache. It does not report what you played, finished, or deleted.</li>
     <li>As with any file download, the hosting provider necessarily receives technical information such as your IP address, the request time, the system user agent, and which file was requested, and handles it under its own policies. The developer receives no per-user download logs from GitHub Releases, only aggregate download counts.</li>
-    <li>Downloaded audio, playback position, speed, and scope choices stay on your device. You can delete downloaded audio per day or all at once in Aa, Audio, Manage downloads. Deleting the app removes downloaded audio with its other local data.</li>
+    <li>Downloaded audio, playback position, speed, and scope choices stay on your device. You can delete downloaded audio per day or all at once in Aa, Audio, Manage downloads. Deleting a day's audio removes its files, saved listening position, finished marks, and verification records for that day. Delete all audio clears all downloaded audio files, listening positions, finished marks, and verification records; your settings (including download-ahead, continuous play, speed, and scope) are unchanged. Deleting the app removes downloaded audio and those choices with its other local data.</li>
     <li>Listening never marks chapters read, advances your reading plan, or moves your reading place.</li>
   </ul>
 
   <h2>Retention and deletion</h2>
   <p>Local Matins information remains on your device until you change it, clear it where Matins provides a control, or delete the app.</p>
   <ul>
-    <li>Recent searches can be cleared with <strong>Clear history</strong> in Matins.</li>
+    <li>Clearing the search field with <strong>Clear search</strong> only empties the field and leaves Recent intact. To delete saved searches, use <strong>Clear history</strong> in Contents; it removes all five Recent slots from this device.</li>
     <li>A chapter marked as read can be unmarked.</li>
     <li>Appearance, layout, start-date, and reminder settings can be changed in Matins.</li>
+    <li>Downloaded audio can be deleted per day or all at once in Aa, Audio, Manage downloads.</li>
     <li>Matins does not currently provide one in-app button that resets every local preference and reading record.</li>
     <li>Deleting Matins from your device removes the app and its local app data from that device, subject to any device backup or restore behavior controlled by Apple and your settings.</li>
   </ul>
